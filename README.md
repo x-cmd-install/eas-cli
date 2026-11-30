@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,398 · **Forks**: 277 · **Open issues**: 1,449 · **Contributors**: 118
+- **Stars**: 1,400 · **Forks**: 276 · **Open issues**: 1,450 · **Contributors**: 118
 
 ## Totals (cumulative)
 
-- **Releases**: 456 · **Merged PRs**: 2708 · **Open PRs**: 268 · **Closed issues**: 1181 · **Open issues**: 268 · **Commits**: 3984
+- **Releases**: 456 · **Merged PRs**: 2708 · **Open PRs**: 268 · **Closed issues**: 1181 · **Open issues**: 269 · **Commits**: 3984
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 13 | 68 | 77 | 1 | 19 | 84 |
-| last60d | 2026-09-30 | 26 | 241 | 100 | 11 | 29 | 292 |
-| 90d | 2026-08-31 | 41 | 342 | 122 | 24 | 40 | 456 |
-| last180d | 2026-06-02 | 65 | 638 | 199 | 55 | 52 | 808 |
-| 360d | 2025-12-04 | 99 | 946 | 256 | 100 | 93 | 1193 |
-| last720d | 2024-12-09 | 100 | 1197 | 262 | 193 | 212 | 1631 |
+| 30d | 2026-10-31 | 12 | 68 | 76 | 1 | 20 | 84 |
+| last60d | 2026-10-01 | 26 | 227 | 99 | 11 | 30 | 292 |
+| 90d | 2026-09-01 | 39 | 340 | 122 | 24 | 41 | 456 |
+| last180d | 2026-06-03 | 65 | 636 | 198 | 55 | 53 | 808 |
+| 360d | 2025-12-05 | 99 | 946 | 256 | 100 | 94 | 1193 |
+| last720d | 2024-12-10 | 100 | 1195 | 262 | 191 | 211 | 1628 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for eas-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:54:28Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:26:11Z._
