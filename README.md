@@ -14,11 +14,11 @@ x install eas-cli
 
 ## Code insight
 
-Total: **453,215** lines of code across **2263** files in the top 5 languages.
+Total: **454,273** lines of code across **2268** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 339,016 | 10,610 | 35,692 | 2105 |
+| TypeScript | 340,074 | 10,633 | 35,817 | 2110 |
 | Json | 111,245 | 0 | 9 | 92 |
 | C | 996 | 77 | 88 | 6 |
 | Yaml | 541 | 1 | 26 | 37 |
@@ -26,7 +26,7 @@ Total: **453,215** lines of code across **2263** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.9 / 10**
+Overall score: **6.2 / 10**
 
 Lowest-scoring checks:
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v27.11.0` (2026-11-19)
-- **Last commit**: 2026-12-01
+- **Latest**: `v28.0.0` (2026-12-02)
+- **Last commit**: 2026-12-02
 
 ## Popularity
 
-- **Stars**: 1,401 · **Forks**: 276 · **Open issues**: 1,450 · **Contributors**: 118
+- **Stars**: 1,402 · **Forks**: 277 · **Open issues**: 1,450 · **Contributors**: 119
 
 ## Totals (cumulative)
 
-- **Releases**: 456 · **Merged PRs**: 2721 · **Open PRs**: 256 · **Closed issues**: 1181 · **Open issues**: 269 · **Commits**: 3997
+- **Releases**: 457 · **Merged PRs**: 2725 · **Open PRs**: 258 · **Closed issues**: 1184 · **Open issues**: 266 · **Commits**: 4004
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 12 | 81 | 65 | 1 | 19 | 97 |
-| last60d | 2026-10-02 | 26 | 234 | 86 | 11 | 30 | 305 |
-| 90d | 2026-09-02 | 39 | 351 | 111 | 24 | 41 | 469 |
-| last180d | 2026-06-04 | 65 | 649 | 185 | 55 | 53 | 821 |
-| 360d | 2025-12-06 | 99 | 959 | 244 | 100 | 94 | 1206 |
-| last720d | 2024-12-11 | 100 | 1205 | 250 | 190 | 210 | 1634 |
+| 30d | 2026-11-02 | 13 | 84 | 67 | 1 | 17 | 104 |
+| last60d | 2026-10-03 | 25 | 237 | 89 | 11 | 28 | 312 |
+| 90d | 2026-09-03 | 40 | 348 | 114 | 26 | 38 | 476 |
+| last180d | 2026-06-05 | 66 | 651 | 186 | 58 | 50 | 828 |
+| 360d | 2025-12-07 | 100 | 963 | 246 | 103 | 91 | 1213 |
+| last720d | 2024-12-12 | 100 | 1209 | 252 | 193 | 207 | 1639 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for eas-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:44:23Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:52:14Z._
