@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/expo/eas-cli/releases/469904775",
-  "assets_url": "https://api.github.com/repos/expo/eas-cli/releases/469904775/assets",
-  "upload_url": "https://uploads.github.com/repos/expo/eas-cli/releases/469904775/assets{?name,label}",
-  "html_url": "https://github.com/expo/eas-cli/releases/tag/v28.1.1",
-  "id": 469904775,
+  "url": "https://api.github.com/repos/expo/eas-cli/releases/470675949",
+  "assets_url": "https://api.github.com/repos/expo/eas-cli/releases/470675949/assets",
+  "upload_url": "https://uploads.github.com/repos/expo/eas-cli/releases/470675949/assets{?name,label}",
+  "html_url": "https://github.com/expo/eas-cli/releases/tag/v28.2.0",
+  "id": 470675949,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOERxXE84cAi2H",
-  "tag_name": "v28.1.1",
-  "target_commitish": "41a6ed38278075fc4f476a5eeafb94ca0377819b",
-  "name": "v28.1.1",
+  "node_id": "RE_kwDOERxXE84cDfHt",
+  "tag_name": "v28.2.0",
+  "target_commitish": "15f2b9573593adb258b2bb5a67d12bdb24d40ed4",
+  "name": "v28.2.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-05T01:02:28Z",
-  "updated_at": "2026-12-05T01:05:23Z",
-  "published_at": "2026-12-05T01:05:23Z",
+  "created_at": "2026-12-05T21:37:08Z",
+  "updated_at": "2026-12-05T21:40:11Z",
+  "published_at": "2026-12-05T21:40:11Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/expo/eas-cli/tarball/v28.1.1",
-  "zipball_url": "https://api.github.com/repos/expo/eas-cli/zipball/v28.1.1",
-  "body": "v28.1.1\n\n### 🐛 Bug fixes\n\n- [worker] Skip unused package-manager version checks during worker startup. ([#5030](https://github.com/expo/eas-cli/pull/5030) by [@gwdp](https://github.com/gwdp))\n- [eas-cli] Auto-detect tvOS from `@react-native-tvos/config-tv`'s `isTV: true` plugin option in managed projects and pass the resolved Apple platform (such as `TV_OS`) when `eas submit` creates an App Store Connect app record. ([#5023](https://github.com/expo/eas-cli/pull/5023) by [@notbrent](https://github.com/notbrent))\n\n"
+  "tarball_url": "https://api.github.com/repos/expo/eas-cli/tarball/v28.2.0",
+  "zipball_url": "https://api.github.com/repos/expo/eas-cli/zipball/v28.2.0",
+  "body": "v28.2.0\n\n### 🎉 New features\n\n- [eas-cli] Sign in to Apple with `EXPO_APPLE_APP_SPECIFIC_PASSWORD` when `EXPO_APPLE_ID` is set and no Apple ID password is given. ([#5020](https://github.com/expo/eas-cli/pull/5020) by [@douglowder](https://github.com/douglowder))\n\n"
 }
