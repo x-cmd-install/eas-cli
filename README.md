@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v28.3.0` (2026-12-11)
+- **Latest**: `v28.3.1` (2026-12-12)
 - **Last commit**: 2026-12-12
 
 ## Popularity
@@ -51,27 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 461 · **Merged PRs**: 2780 · **Open PRs**: 257 · **Closed issues**: 1192 · **Open issues**: 264 · **Commits**: 4067
+- **Releases**: 462 · **Merged PRs**: 2781 · **Open PRs**: 257 · **Closed issues**: 1193 · **Open issues**: 263 · **Commits**: 4070
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 9 | 87 | 72 | 2 | 15 | 119 |
-| last60d | 2026-10-13 | 25 | 234 | 91 | 13 | 29 | 329 |
-| 90d | 2026-09-13 | 38 | 373 | 108 | 26 | 36 | 498 |
-| last180d | 2026-06-15 | 69 | 687 | 173 | 63 | 48 | 873 |
-| 360d | 2025-12-17 | 100 | 1017 | 245 | 110 | 87 | 1276 |
-| last720d | 2024-12-22 | 100 | 1253 | 250 | 196 | 201 | 1691 |
-
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/eas-cli). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `28.2.0` | ✅ latest |
-| Nix unstable | `27.2.0` | ⚠️ outdated |
+| 30d | 2026-11-13 | 8 | 79 | 70 | 2 | 14 | 102 |
+| last60d | 2026-10-14 | 26 | 226 | 91 | 12 | 29 | 271 |
+| 90d | 2026-09-14 | 39 | 371 | 107 | 26 | 35 | 463 |
+| last180d | 2026-06-16 | 69 | 685 | 172 | 63 | 47 | 859 |
+| 360d | 2025-12-18 | 100 | 1018 | 245 | 111 | 86 | 1278 |
+| last720d | 2024-12-23 | 100 | 1254 | 250 | 197 | 200 | 1694 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for eas-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:10:07Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:57:06Z._
