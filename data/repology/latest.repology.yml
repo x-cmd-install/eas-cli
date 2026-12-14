@@ -1,7 +1,18 @@
+- repo: nix_unstable
+  srcname: eas-cli
+  visiblename: eas-cli
+  version: 27.2.0
+  origversion: null
+  status: outdated
+  summary: EAS command line tool from submodule
+  maintainers:
+    - mk337337@gmail.com
+  licenses:
+    - MIT
 - repo: homebrew
   srcname: eas-cli
   visiblename: eas-cli
-  version: 28.2.0
+  version: 28.3.1
   origversion: null
   status: newest
   summary: Command-line tool for working with Expo Application Services
@@ -39,17 +50,6 @@
   licenses:
     - MIT
 - repo: nix_stable_26_11
-  srcname: eas-cli
-  visiblename: eas-cli
-  version: 27.2.0
-  origversion: null
-  status: outdated
-  summary: EAS command line tool from submodule
-  maintainers:
-    - mk337337@gmail.com
-  licenses:
-    - MIT
-- repo: nix_unstable
   srcname: eas-cli
   visiblename: eas-cli
   version: 27.2.0
