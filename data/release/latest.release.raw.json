@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/expo/eas-cli/releases/479583055",
-  "assets_url": "https://api.github.com/repos/expo/eas-cli/releases/479583055/assets",
-  "upload_url": "https://uploads.github.com/repos/expo/eas-cli/releases/479583055/assets{?name,label}",
-  "html_url": "https://github.com/expo/eas-cli/releases/tag/v28.3.1",
-  "id": 479583055,
+  "url": "https://api.github.com/repos/expo/eas-cli/releases/483684747",
+  "assets_url": "https://api.github.com/repos/expo/eas-cli/releases/483684747/assets",
+  "upload_url": "https://uploads.github.com/repos/expo/eas-cli/releases/483684747/assets{?name,label}",
+  "html_url": "https://github.com/expo/eas-cli/releases/tag/v28.4.1",
+  "id": 483684747,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOERxXE84cldtP",
-  "tag_name": "v28.3.1",
-  "target_commitish": "bde3c722278210918f4e13f2ec50445c80fde301",
-  "name": "v28.3.1",
+  "node_id": "RE_kwDOERxXE84c1HGL",
+  "tag_name": "v28.4.1",
+  "target_commitish": "daa8a81cdd89775b629f89cfe6582993f927fec7",
+  "name": "v28.4.1",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-12T15:24:15Z",
-  "updated_at": "2026-12-12T15:27:20Z",
-  "published_at": "2026-12-12T15:27:20Z",
+  "created_at": "2026-12-15T18:19:52Z",
+  "updated_at": "2026-12-15T18:22:31Z",
+  "published_at": "2026-12-15T18:22:31Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/expo/eas-cli/tarball/v28.3.1",
-  "zipball_url": "https://api.github.com/repos/expo/eas-cli/zipball/v28.3.1",
-  "body": "v28.3.1\n\n### 🐛 Bug fixes\n\n- [build-tools] Collect agent-device 0.22 session events, so agent-device Simulator sessions on a cold simulator, such as local egress sessions, no longer stop at their idle timeout while commands run. ([#5095](https://github.com/expo/eas-cli/pull/5095) by [@alanjhughes](https://github.com/alanjhughes))\n- [build-tools] Update the Codex CLI used by agent jobs to `0.177.3` so they can use newer models. ([#5096](https://github.com/expo/eas-cli/pull/5096) by [@brentvatne](https://github.com/brentvatne))\n\n"
+  "tarball_url": "https://api.github.com/repos/expo/eas-cli/tarball/v28.4.1",
+  "zipball_url": "https://api.github.com/repos/expo/eas-cli/zipball/v28.4.1",
+  "body": "v28.4.1\n\n### 🐛 Bug fixes\n\n- [build-tools] Bump `@expo/repack-app` to `0.11.0`, which adds the `appVersion` and `appBuildVersion` options and the Apple TV and Android TV icon and iOS signing fixes from 0.10.x. ([#5107](https://github.com/expo/eas-cli/pull/5107) by [@douglowder](https://github.com/douglowder))\n- [build-tools] Pass the build number and app version that EAS assigned to the job to `@expo/repack-app` in `eas/repack`, so that a repacked app can carry the build number that EAS records. ([#4797](https://github.com/expo/eas-cli/pull/4797) by [@benjaminkomen](https://github.com/benjaminkomen))\n\n"
 }
