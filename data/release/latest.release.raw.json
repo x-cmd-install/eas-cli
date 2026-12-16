@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/expo/eas-cli/releases/483684747",
-  "assets_url": "https://api.github.com/repos/expo/eas-cli/releases/483684747/assets",
-  "upload_url": "https://uploads.github.com/repos/expo/eas-cli/releases/483684747/assets{?name,label}",
-  "html_url": "https://github.com/expo/eas-cli/releases/tag/v28.4.1",
-  "id": 483684747,
+  "url": "https://api.github.com/repos/expo/eas-cli/releases/484913094",
+  "assets_url": "https://api.github.com/repos/expo/eas-cli/releases/484913094/assets",
+  "upload_url": "https://uploads.github.com/repos/expo/eas-cli/releases/484913094/assets{?name,label}",
+  "html_url": "https://github.com/expo/eas-cli/releases/tag/v28.5.0",
+  "id": 484913094,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOERxXE84c1HGL",
-  "tag_name": "v28.4.1",
-  "target_commitish": "daa8a81cdd89775b629f89cfe6582993f927fec7",
-  "name": "v28.4.1",
+  "node_id": "RE_kwDOERxXE84c5y_G",
+  "tag_name": "v28.5.0",
+  "target_commitish": "af144e4bea29521e4c9b48767db789c02a1f15cc",
+  "name": "v28.5.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-15T18:19:52Z",
-  "updated_at": "2026-12-15T18:22:31Z",
-  "published_at": "2026-12-15T18:22:31Z",
+  "created_at": "2026-12-16T14:14:54Z",
+  "updated_at": "2026-12-16T14:17:56Z",
+  "published_at": "2026-12-16T14:17:56Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/expo/eas-cli/tarball/v28.4.1",
-  "zipball_url": "https://api.github.com/repos/expo/eas-cli/zipball/v28.4.1",
-  "body": "v28.4.1\n\n### 🐛 Bug fixes\n\n- [build-tools] Bump `@expo/repack-app` to `0.11.0`, which adds the `appVersion` and `appBuildVersion` options and the Apple TV and Android TV icon and iOS signing fixes from 0.10.x. ([#5107](https://github.com/expo/eas-cli/pull/5107) by [@douglowder](https://github.com/douglowder))\n- [build-tools] Pass the build number and app version that EAS assigned to the job to `@expo/repack-app` in `eas/repack`, so that a repacked app can carry the build number that EAS records. ([#4797](https://github.com/expo/eas-cli/pull/4797) by [@benjaminkomen](https://github.com/benjaminkomen))\n\n"
+  "tarball_url": "https://api.github.com/repos/expo/eas-cli/tarball/v28.5.0",
+  "zipball_url": "https://api.github.com/repos/expo/eas-cli/zipball/v28.5.0",
+  "body": "v28.5.0\n\n### 🎉 New features\n\n- [eas-cli] Add `eas observe:feedback` to show the feedback that app users send with `Observe.reportFeedback`, `eas observe:feedback:view` to show one report, and `eas observe:feedback:set-status` to mark a report as reviewed or done. ([#5121](https://github.com/expo/eas-cli/pull/5121) by [@kadikraman](https://github.com/kadikraman))\n\n### 🐛 Bug fixes\n\n- [build-tools] Deny the Claude Code agent of `eas/run_agent` every MCP tool that the `allowed_tools` of its server leaves out. ([#5108](https://github.com/expo/eas-cli/pull/5108) by [@AHGIJMKLKKZNPJKQR](https://github.com/AHGIJMKLKKZNPJKQR))\n- [build-tools] Stop the Claude Code agent of `eas/run_agent` from attaching files that its prompt `@`-mentions, and update Claude Code to 2.1.347. ([#5114](https://github.com/expo/eas-cli/pull/5114) by [@AHGIJMKLKKZNPJKQR](https://github.com/AHGIJMKLKKZNPJKQR))\n- [build-tools] Find the failure screenshot of a Maestro flow whose name is over 234 bytes. Maestro 2.12.0 and later cut the name of the flow's output directory and add a hash, so the directory no longer matched the flow. ([#5109](https://github.com/expo/eas-cli/pull/5109) by [@hSATAC](https://github.com/hSATAC))\n- [build-tools] Find the failure screenshot of a Maestro flow on iOS jobs when the flow name has a character with two Unicode forms, such as `é`. Java 17 on macOS writes the name of the flow's output directory in decomposed form, so the directory did not match the flow. ([#5110](https://github.com/expo/eas-cli/pull/5110) by [@hSATAC](https://github.com/hSATAC))\n\n"
 }
