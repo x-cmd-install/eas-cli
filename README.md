@@ -14,11 +14,11 @@ x install eas-cli
 
 ## Code insight
 
-Total: **497,332** lines of code across **2411** files in the top 5 languages.
+Total: **498,208** lines of code across **2415** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 376,330 | 11,634 | 39,165 | 2253 |
+| TypeScript | 377,206 | 11,641 | 39,313 | 2257 |
 | Json | 118,047 | 0 | 9 | 92 |
 | C | 996 | 77 | 88 | 6 |
 | Yaml | 541 | 1 | 26 | 37 |
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 465 · **Merged PRs**: 2803 · **Open PRs**: 262 · **Closed issues**: 1194 · **Open issues**: 264 · **Commits**: 4098
+- **Releases**: 465 · **Merged PRs**: 2808 · **Open PRs**: 262 · **Closed issues**: 1194 · **Open issues**: 264 · **Commits**: 4103
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 10 | 95 | 72 | 2 | 14 | 0 |
-| last60d | 2026-10-18 | 25 | 222 | 92 | 10 | 27 | 0 |
-| 90d | 2026-09-18 | 36 | 370 | 107 | 26 | 33 | 0 |
-| last180d | 2026-06-20 | 71 | 698 | 173 | 62 | 48 | 0 |
-| 360d | 2025-12-22 | 100 | 1039 | 250 | 112 | 87 | 0 |
-| last720d | 2024-12-27 | 100 | 1275 | 255 | 198 | 201 | 1722 |
+| 30d | 2026-11-18 | 10 | 96 | 71 | 2 | 14 | 135 |
+| last60d | 2026-10-19 | 25 | 221 | 92 | 10 | 27 | 304 |
+| 90d | 2026-09-19 | 36 | 375 | 105 | 25 | 33 | 496 |
+| last180d | 2026-06-21 | 71 | 703 | 173 | 62 | 48 | 892 |
+| 360d | 2025-12-23 | 100 | 1044 | 250 | 112 | 87 | 1311 |
+| last720d | 2024-12-28 | 100 | 1280 | 255 | 197 | 201 | 1727 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for eas-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T11:04:53Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:55:53Z._
