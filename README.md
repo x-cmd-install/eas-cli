@@ -14,12 +14,12 @@ x install eas-cli
 
 ## Code insight
 
-Total: **499,509** lines of code across **2421** files in the top 5 languages.
+Total: **499,472** lines of code across **2421** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 378,507 | 11,649 | 39,444 | 2263 |
-| Json | 118,047 | 0 | 9 | 92 |
+| TypeScript | 378,503 | 11,648 | 39,442 | 2263 |
+| Json | 118,014 | 0 | 9 | 92 |
 | C | 996 | 77 | 88 | 6 |
 | Yaml | 541 | 1 | 26 | 37 |
 | JavaScript | 426 | 27 | 39 | 23 |
@@ -43,35 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v28.5.0` (2026-12-16)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-26
 
 ## Popularity
 
-- **Stars**: 1,412 · **Forks**: 282 · **Open issues**: 1,463 · **Contributors**: 125
+- **Stars**: 1,412 · **Forks**: 283 · **Open issues**: 1,463 · **Contributors**: 125
 
 ## Totals (cumulative)
 
-- **Releases**: 465 · **Merged PRs**: 2818 · **Open PRs**: 291 · **Closed issues**: 1199 · **Open issues**: 264 · **Commits**: 4113
+- **Releases**: 465 · **Merged PRs**: 2819 · **Open PRs**: 292 · **Closed issues**: 1199 · **Open issues**: 264 · **Commits**: 4114
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 9 | 63 | 89 | 1 | 13 | 132 |
-| last60d | 2026-10-27 | 23 | 183 | 119 | 11 | 25 | 280 |
-| 90d | 2026-09-27 | 35 | 366 | 132 | 27 | 32 | 483 |
-| last180d | 2026-06-29 | 70 | 700 | 197 | 64 | 47 | 890 |
-| 360d | 2025-12-31 | 100 | 1054 | 279 | 117 | 87 | 1321 |
-| last720d | 2025-01-05 | 100 | 1290 | 284 | 199 | 200 | 1736 |
-
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/eas-cli). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `28.5.0` | ✅ latest |
-| Nix unstable | `27.2.0` | ⚠️ outdated |
+| 30d | 2026-11-27 | 9 | 60 | 90 | 1 | 13 | 100 |
+| last60d | 2026-10-28 | 23 | 183 | 119 | 11 | 24 | 231 |
+| 90d | 2026-09-28 | 35 | 364 | 133 | 26 | 31 | 438 |
+| last180d | 2026-06-30 | 69 | 698 | 198 | 64 | 47 | 876 |
+| 360d | 2026-01-01 | 100 | 1055 | 280 | 116 | 87 | 1319 |
+| last720d | 2025-01-06 | 100 | 1290 | 285 | 198 | 200 | 1737 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for eas-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:40:16Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:34:56Z._
