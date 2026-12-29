@@ -14,11 +14,11 @@ x install eas-cli
 
 ## Code insight
 
-Total: **499,725** lines of code across **2423** files in the top 5 languages.
+Total: **499,794** lines of code across **2423** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 378,756 | 11,653 | 39,478 | 2265 |
+| TypeScript | 378,825 | 11,656 | 39,483 | 2265 |
 | Json | 118,014 | 0 | 9 | 92 |
 | C | 996 | 77 | 88 | 6 |
 | Yaml | 541 | 1 | 26 | 37 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,412 · **Forks**: 283 · **Open issues**: 1,464 · **Contributors**: 125
+- **Stars**: 1,412 · **Forks**: 282 · **Open issues**: 1,464 · **Contributors**: 126
 
 ## Totals (cumulative)
 
-- **Releases**: 465 · **Merged PRs**: 2822 · **Open PRs**: 291 · **Closed issues**: 1199 · **Open issues**: 265 · **Commits**: 4117
+- **Releases**: 465 · **Merged PRs**: 2823 · **Open PRs**: 292 · **Closed issues**: 1200 · **Open issues**: 264 · **Commits**: 4118
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 9 | 63 | 89 | 1 | 14 | 0 |
-| last60d | 2026-10-29 | 22 | 181 | 115 | 10 | 25 | 0 |
-| 90d | 2026-09-29 | 35 | 363 | 132 | 25 | 32 | 0 |
-| last180d | 2026-07-01 | 69 | 694 | 196 | 64 | 48 | 0 |
-| 360d | 2026-01-02 | 100 | 1058 | 279 | 116 | 88 | 0 |
-| last720d | 2025-01-07 | 100 | 1292 | 284 | 196 | 201 | 1739 |
+| 30d | 2026-11-29 | 9 | 63 | 91 | 1 | 13 | 0 |
+| last60d | 2026-10-30 | 22 | 179 | 116 | 11 | 24 | 0 |
+| 90d | 2026-09-30 | 35 | 355 | 133 | 24 | 31 | 0 |
+| last180d | 2026-07-02 | 68 | 690 | 197 | 65 | 46 | 0 |
+| 360d | 2026-01-03 | 100 | 1059 | 280 | 116 | 87 | 0 |
+| last720d | 2025-01-08 | 100 | 1289 | 285 | 197 | 200 | 1736 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for eas-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:33:35Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:18:33Z._
