@@ -26,7 +26,7 @@ Total: **499,794** lines of code across **2423** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.2 / 10**
+Overall score: **6.1 / 10**
 
 Lowest-scoring checks:
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,412 · **Forks**: 282 · **Open issues**: 1,464 · **Contributors**: 126
+- **Stars**: 1,413 · **Forks**: 282 · **Open issues**: 1,464 · **Contributors**: 126
 
 ## Totals (cumulative)
 
-- **Releases**: 465 · **Merged PRs**: 2823 · **Open PRs**: 292 · **Closed issues**: 1200 · **Open issues**: 264 · **Commits**: 4118
+- **Releases**: 465 · **Merged PRs**: 2823 · **Open PRs**: 293 · **Closed issues**: 1200 · **Open issues**: 264 · **Commits**: 4118
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 9 | 63 | 91 | 1 | 13 | 0 |
-| last60d | 2026-10-30 | 22 | 179 | 116 | 11 | 24 | 0 |
-| 90d | 2026-09-30 | 35 | 355 | 133 | 24 | 31 | 0 |
-| last180d | 2026-07-02 | 68 | 690 | 197 | 65 | 46 | 0 |
-| 360d | 2026-01-03 | 100 | 1059 | 280 | 116 | 87 | 0 |
-| last720d | 2025-01-08 | 100 | 1289 | 285 | 197 | 200 | 1736 |
+| 30d | 2026-11-30 | 9 | 61 | 92 | 1 | 13 | 104 |
+| last60d | 2026-10-31 | 21 | 178 | 117 | 11 | 24 | 235 |
+| 90d | 2026-10-01 | 35 | 341 | 134 | 24 | 31 | 442 |
+| last180d | 2026-07-03 | 68 | 682 | 197 | 65 | 46 | 880 |
+| 360d | 2026-01-04 | 100 | 1059 | 281 | 116 | 87 | 1323 |
+| last720d | 2025-01-09 | 100 | 1289 | 286 | 196 | 200 | 1731 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for eas-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:18:33Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:17:43Z._
