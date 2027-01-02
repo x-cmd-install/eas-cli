@@ -47,31 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,413 · **Forks**: 283 · **Open issues**: 1,464 · **Contributors**: 126
+- **Stars**: 1,413 · **Forks**: 284 · **Open issues**: 1,464 · **Contributors**: 126
 
 ## Totals (cumulative)
 
-- **Releases**: 465 · **Merged PRs**: 2823 · **Open PRs**: 296 · **Closed issues**: 1200 · **Open issues**: 264 · **Commits**: 4119
+- **Releases**: 465 · **Merged PRs**: 2823 · **Open PRs**: 297 · **Closed issues**: 1200 · **Open issues**: 264 · **Commits**: 4119
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 9 | 58 | 89 | 1 | 13 | 105 |
-| last60d | 2026-11-02 | 21 | 176 | 120 | 9 | 23 | 236 |
-| 90d | 2026-10-03 | 33 | 334 | 135 | 22 | 31 | 443 |
-| last180d | 2026-07-05 | 68 | 682 | 200 | 63 | 45 | 881 |
-| 360d | 2026-01-06 | 100 | 1058 | 284 | 116 | 87 | 1324 |
-| last720d | 2025-01-11 | 100 | 1287 | 289 | 196 | 199 | 1725 |
-
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/eas-cli). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `28.5.0` | ✅ latest |
-| Nix unstable | `27.2.0` | ⚠️ outdated |
+| 30d | 2026-12-03 | 8 | 52 | 85 | 1 | 12 | 105 |
+| last60d | 2026-11-03 | 21 | 172 | 121 | 8 | 23 | 236 |
+| 90d | 2026-10-04 | 33 | 333 | 135 | 20 | 31 | 443 |
+| last180d | 2026-07-06 | 68 | 667 | 201 | 63 | 45 | 881 |
+| 360d | 2026-01-07 | 100 | 1054 | 285 | 116 | 87 | 1324 |
+| last720d | 2025-01-12 | 100 | 1287 | 290 | 196 | 198 | 1725 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for eas-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:56:04Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:34:47Z._
